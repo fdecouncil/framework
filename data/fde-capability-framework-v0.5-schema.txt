@@ -1,0 +1,90 @@
+FDE Council Professional Capability Framework v0.5 (public draft)
+Machine-readable schema note
+Extracted 30 November 2026 from the published HTML at
+https://www.fdecouncil.com/framework/
+Cross-checked against the v0.5 PDF at
+https://www.fdecouncil.com/downloads/fde-capability-framework-v0.5.pdf
+Licensed under CC BY 4.0. Use does not imply endorsement by FDE Council.
+
+This note describes three files published alongside the PDF:
+
+  fde-capability-framework-v0.5.json
+    The full machine-readable record.
+
+  fde-capability-framework-v0.5-domains.csv
+    One row per domain (11 core domains plus the cross-cutting domain).
+
+  fde-capability-framework-v0.5-indicators.csv
+    One row per behavioral indicator (130 indicators).
+
+Nothing in these files is a certification standard or a set of pass criteria.
+The published draft has not been validated by a job task analysis, and nobody
+can be assessed or certified against it. The indicator text is copied verbatim
+from the framework page. Typographic apostrophes match the published HTML.
+
+JSON record
+-----------
+name, short_name, version, status, license, license_url, doi, doi_url
+canonical_html, canonical_pdf, comment_period_closes (YYYY-MM-DD)
+publisher, editor
+extracted_from, extracted_on
+not_a_certification_standard (true)
+job_task_analysis_validated (false)
+indicator_use
+
+levels.names
+  Associate, Practitioner, Lead
+
+levels.definitions
+  The published one-sentence definition of each level.
+
+levels.cumulative
+  The published rule that indicators are cumulative.
+
+levels.note
+  The published note that years of experience are not used to define levels.
+
+core_domains[]
+  id            D1 to D11
+  number        1 to 11
+  kind          "core"
+  name          Official domain name
+  definition    The "What an FDE must be able to do" definition
+  note          The short note under the definition, including "New in v0.5"
+                or "unchanged from v0.3" wording where published
+  indicators    Object with keys Associate, Practitioner, Lead; each value is
+                an array of indicator strings in published order
+  html_anchor   URL of that domain on the framework page
+
+cross_cutting_domains[]
+  The same shape as a core domain, plus:
+  id            RC
+  number        null (the domain is not numbered)
+  kind          "cross_cutting"
+  name          Regulation, Compliance and Responsible AI
+  checkpoints   The five published compliance checkpoints, in order
+
+CSV columns (domains)
+---------------------
+framework_version, domain_id, domain_kind, domain_number, domain_name,
+definition, note, html_anchor
+
+CSV columns (indicators)
+------------------------
+framework_version, domain_id, domain_kind, domain_number, domain_name,
+level, indicator_index (1-based within that domain and level),
+indicator_text, html_anchor
+
+Encoding: UTF-8. JSON is indented. CSV uses RFC 4180 quoting. The JSON and
+CSV files contain the same domain names, definitions and indicator text.
+
+Citation
+--------
+Cite the framework itself, not only these files:
+
+  FDE Council. (2026). FDE Council Professional Capability Framework
+  (Version 0.5, public draft). https://doi.org/10.5281/zenodo.24611722
+
+The concept DOI above will point to the latest Zenodo version once the
+machine-readable files are added to that record. Official citation
+formats: https://www.fdecouncil.com/cite/

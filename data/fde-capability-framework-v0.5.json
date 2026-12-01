@@ -1,0 +1,379 @@
+{
+  "name": "FDE Council Professional Capability Framework",
+  "short_name": "FDE Framework",
+  "version": "0.5",
+  "status": "public draft",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "doi": "10.5281/zenodo.24611722",
+  "doi_url": "https://doi.org/10.5281/zenodo.24611722",
+  "canonical_html": "https://www.fdecouncil.com/framework/",
+  "canonical_pdf": "https://www.fdecouncil.com/downloads/fde-capability-framework-v0.5.pdf",
+  "comment_period_closes": "2026-12-19",
+  "publisher": "FDE Council",
+  "editor": "Noor Surani",
+  "extracted_from": "https://www.fdecouncil.com/framework/ (FDE Framework v0.5 public draft HTML). Behavioral indicators and definitions are copied verbatim from that page.",
+  "extracted_on": "2026-11-30",
+  "not_a_certification_standard": true,
+  "job_task_analysis_validated": false,
+  "indicator_use": "Illustrative, for self-reflection and community review, not pass criteria.",
+  "levels": {
+    "names": [
+      "Associate",
+      "Practitioner",
+      "Lead"
+    ],
+    "definitions": {
+      "Associate": "Delivers well-defined parts of a deployment under guidance. Reliable on scoped tasks; asks for help early.",
+      "Practitioner": "Owns a deployment end to end for one customer or workstream, working independently in ambiguous environments.",
+      "Lead": "Owns several or high-stakes deployments, sets the approach for others, shapes the vendor’s product and playbooks, and is trusted by customer executives."
+    },
+    "cumulative": "Indicators are cumulative. A Practitioner is expected to show the Associate indicators as well, and a Lead the Practitioner indicators.",
+    "note": "Years of experience are deliberately not used to define levels. Trust with customer executives is a description of Lead scope, not a separate skill. The skill of adapting communication for executives sits in Domain 9."
+  },
+  "core_domains": [
+    {
+      "id": "D1",
+      "number": 1,
+      "kind": "core",
+      "name": "Discovery and Problem Framing",
+      "definition": "Enter an unfamiliar environment, learn the domain, observe actual work, distinguish symptoms from root causes, identify who decides, and name the problem worth solving. Recommend go, reshape, or stop when data, access, sponsorship, or feasibility is missing.",
+      "note": "What an FDE must be able to do. Description unchanged from v0.3.",
+      "indicators": {
+        "Associate": [
+          "Prepares and runs discovery sessions from a provided guide, and writes up notes the same day that capture workflows, pain points and open questions.",
+          "Observes real users doing the work, and records where actual practice differs from documented process.",
+          "Asks clarifying questions and records stated assumptions instead of filling gaps with guesses."
+        ],
+        "Practitioner": [
+          "Runs discovery independently across business and technical stakeholders, and produces a one-page problem statement with a baseline, a target measure and named assumptions that the sponsor signs off.",
+          "Names the person who decides, the operative constraint, and the root cause, with the evidence for each.",
+          "Checks data, access, sponsorship and feasibility before build starts, and writes a go, reshape or stop recommendation with reasons.",
+          "Converts findings into a short list of prioritized, testable hypotheses."
+        ],
+        "Lead": [
+          "Designs discovery for multi-team or executive engagements, and resolves conflicting goals between stakeholders into one agreed problem statement.",
+          "Reshapes or declines engagements that fail readiness checks, and explains the decision to customer executives and to their own leadership.",
+          "Publishes discovery guides and readiness criteria that other FDEs adopt.",
+          "Coaches other FDEs through politically sensitive or hostile discovery."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-1"
+    },
+    {
+      "id": "D2",
+      "number": 2,
+      "kind": "core",
+      "name": "Workflow Design and Value Definition",
+      "definition": "Design an improved way of working, including user experience, human decisions, exception handling, measurable benefits, and conditions for success. Compare alternative options before choosing one, including changing the process without new software and automating without AI. When the customer needs to see the value before approving a use case, build a quick, clearly labelled prototype or demo of the future workflow.",
+      "note": "What an FDE must be able to do. Description updated in v0.5: evaluating alternative options and a rapid prototype during value definition were added. The rest is the v0.3 wording.",
+      "indicators": {
+        "Associate": [
+          "Maps the current workflow step by step, including hand-offs, wait times and the systems touched at each step.",
+          "Drafts screens, forms or process steps for an agreed design, and tests them with at least one real user.",
+          "Lists exceptions and edge cases seen in real work, and flags those the design does not yet handle."
+        ],
+        "Practitioner": [
+          "Produces a future-state workflow that shows which decisions stay with people, which are automated, and how exceptions are routed.",
+          "Defines measurable benefits with the customer (time, cost, error rate, throughput or risk) and records the baseline before build.",
+          "Writes the conditions for success and the conditions that would mean the change should not go ahead.",
+          "Revises the design based on user testing, and records what changed and why.",
+          "New in v0.5: Compares at least two alternative options, including a process change with no new software and automation without AI, and records why the chosen option was picked.",
+          "New in v0.5: When the customer needs to see the value first, builds a quick prototype or demo of the future workflow, labels it clearly as a prototype, and records what it does not yet do."
+        ],
+        "Lead": [
+          "Designs workflow changes that span several teams or business units, and gets the owners of each step to agree to them.",
+          "Sets a value model that customer finance or operations leaders accept as the basis for judging the deployment.",
+          "Sets workflow design patterns and value templates that other FDEs reuse.",
+          "New in v0.5: Decides when a value-definition prototype is worth its cost, and keeps it separate from the production build in Domain 5."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-2"
+    },
+    {
+      "id": "D3",
+      "number": 3,
+      "kind": "core",
+      "name": "Solution Architecture and Enterprise Integration",
+      "definition": "Design a practical solution within existing systems and constraints. Choose whether to build, configure, or extend the product, including when no new software is the right answer. Make defensible architecture choices and diagnose problems across system boundaries. When the system calls a model, estimate token and inference cost before build, and choose the right model, or no model, for each step, including smaller or in-house models. Agree security, privacy and compliance requirements during design, not after build.",
+      "note": "What an FDE must be able to do. Description updated in v0.5: AI cost estimation, model choice, and security, privacy and compliance requirements at design were added. The rest is the v0.3 wording.",
+      "indicators": {
+        "Associate": [
+          "Implements integrations against a given design, and documents the interfaces, assumptions and failure modes found.",
+          "Reads and navigates unfamiliar customer systems and codebases, and asks for access through the proper channel.",
+          "Raises integration risks to the lead early, with the evidence found."
+        ],
+        "Practitioner": [
+          "Produces an architecture and decision record that the customer’s architects and security team accept.",
+          "Records the build, configure or extend decision with explicit cost, speed and maintainability trade-offs, including the option of building nothing new.",
+          "Designs to fit the customer’s identity, access, network and data-residency constraints without unsafe workarounds.",
+          "Diagnoses failures that cross system boundaries, and shows the root cause with logs or traces.",
+          "New in v0.5: Produces an AI cost estimate before build, covering tokens, inference and hosting per transaction and per month, and compares it with the value agreed in Domain 2.",
+          "New in v0.5: Gets security, privacy and compliance requirements agreed with their owners during architecture, before build starts."
+        ],
+        "Lead": [
+          "Sets reference architectures and integration patterns that are reused across deployments.",
+          "Negotiates architecture with senior customer technical leaders and with the vendor’s product and engineering teams.",
+          "Makes and defends the case that the right answer is not to build, when that is true.",
+          "New in v0.5: Sets model-choice and AI cost guidelines that keep deployments affordable, including when not to use a model."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-3"
+    },
+    {
+      "id": "D4",
+      "number": 4,
+      "kind": "core",
+      "name": "Data Foundations and Engineering",
+      "definition": "Understand what data means, establish permitted access, assess quality, and build dependable data models, transformations, and pipelines.",
+      "note": "What an FDE must be able to do. Description unchanged from v0.3.",
+      "indicators": {
+        "Associate": [
+          "Writes queries and transformations to a specification, with tests, and documents data issues found.",
+          "Handles sensitive data according to the rules provided, and asks before using data in a new way.",
+          "Reconciles outputs against source samples, and reports differences instead of hiding them."
+        ],
+        "Practitioner": [
+          "Delivers a data readiness assessment covering meaning, quality, lineage, ownership and permitted access, for the data the deployment needs.",
+          "Builds the data models and pipelines the deployment needs, with tests, monitoring and documented owners.",
+          "Confirms permitted access with the data owner in writing before use, and designs handling that satisfies the customer’s governance owners.",
+          "Plans migrations from legacy sources, with reconciliation reports the business signs off."
+        ],
+        "Lead": [
+          "Sets data readiness entry criteria for engagements, and designs data approaches for complex or regulated estates.",
+          "Resolves data ownership and governance disputes between customer teams.",
+          "Builds reusable data patterns and quality checks that are adopted across deployments."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-4"
+    },
+    {
+      "id": "D5",
+      "number": 5,
+      "kind": "core",
+      "name": "Software Engineering and Rapid Experimentation",
+      "definition": "Read and modify unfamiliar code, build working solutions, test risky assumptions quickly, debug effectively, and maintain appropriate engineering quality.",
+      "note": "What an FDE must be able to do. Description unchanged from v0.3. In v0.5, a value-definition prototype can come earlier, in Domain 2. Domain 5 is where the riskiest assumptions are tested and the chosen code is hardened for production.",
+      "indicators": {
+        "Associate": [
+          "Ships well-specified changes in at least one mainstream language, with tests, and follows the team’s code review and version control practice.",
+          "Reads unfamiliar code well enough to make a safe, small change and explain what it affects.",
+          "Debugs with logs, tests and a written hypothesis, and records what was tried."
+        ],
+        "Practitioner": [
+          "Builds a working prototype that tests the riskiest assumption first, and records what the result showed.",
+          "Owns the code for a deployment from prototype to production, at an engineering quality matched to its risk.",
+          "Decides, and writes down, which prototype code is thrown away and which is hardened for production.",
+          "Leaves code, tests and documentation that the customer’s engineers can maintain without the FDE."
+        ],
+        "Lead": [
+          "Sets engineering quality bars for field code that balance speed with risk across deployments.",
+          "Builds reusable components or tools that other FDEs adopt, and that reduce time to a first working result.",
+          "Reviews other FDEs’ code and experiment designs, and raises the quality of their work."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-5"
+    },
+    {
+      "id": "D6",
+      "number": 6,
+      "kind": "core",
+      "name": "Verification, Evaluation and Outcome Measurement",
+      "definition": "Establish whether the solution works, how it fails, whether users can use it, and whether it improves the target workflow, with evidence appropriate to the risk. When the system uses a model, include an agreed test set, allowance for answers that are not deterministic, and a regression check after the model changes. Measure cost as well as quality, including token and inference cost per completed task when a model is used.",
+      "note": "What an FDE must be able to do. Description updated in v0.5: cost is measured alongside quality. The rest is the v0.3 wording.",
+      "indicators": {
+        "Associate": [
+          "Runs existing test and evaluation suites, and reports results accurately, including failures.",
+          "Writes test cases from real examples supplied by users or domain experts.",
+          "Records known failure modes and the conditions that trigger them."
+        ],
+        "Practitioner": [
+          "Agrees acceptance measures with the customer before build, and uses them to make a go or no-go decision.",
+          "Builds an evaluation set with the customer’s domain experts. When the system uses a model, the set allows for answers that are not deterministic and is rerun as a regression check after a model change.",
+          "Runs usability checks with real users, and fixes what blocks them.",
+          "Measures the outcome against the Domain 2 baseline after go-live, and reports it honestly, including when it falls short.",
+          "New in v0.5: Reports quality and cost together, including cost per completed task when a model is used, and compares the cost with the Domain 3 estimate."
+        ],
+        "Lead": [
+          "Defines evaluation methods and quality bars for a portfolio of deployments or for a vertical.",
+          "Sets the level of evidence required in proportion to risk, and holds a release when the evidence is not there.",
+          "Turns recurring field failures into evaluation cases and product feedback that the vendor acts on."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-6"
+    },
+    {
+      "id": "D7",
+      "number": 7,
+      "kind": "core",
+      "name": "Production Deployment, Reliability and Operations",
+      "definition": "Deploy safely, monitor performance, recover from failures, and manage operating costs. When the system calls a model, operating cost includes token and inference cost, and the runbook names the model version, watches for version drift, and says what replaces the model if the provider retires it. Leave the customer able to operate the system: runbooks, knowledge transfer, support, and a named owner.",
+      "note": "What an FDE must be able to do. Description unchanged from v0.3. In v0.5, AI cost is estimated in Domain 3 and measured in Domain 6 before it is tracked here, and the handover is set out in the new enablement and handoff layer.",
+      "indicators": {
+        "Associate": [
+          "Deploys using established pipelines and change processes, and confirms the release works after deployment.",
+          "Adds logging, metrics and alerts to components as specified.",
+          "Reports incidents promptly and accurately, with a timeline of what happened."
+        ],
+        "Practitioner": [
+          "Owns production readiness for a deployment: deployment pipeline, monitoring, alerting, rollback and a tested recovery path.",
+          "Writes a runbook that names the system owner and, when a model is used, the model version, how version drift is watched, and what replaces the model if the provider retires it.",
+          "Tracks operating cost, including token and inference cost when a model is used, against the budget agreed with the customer.",
+          "Completes a handover in which the customer team operates the system without the FDE, and records the named owner at exit."
+        ],
+        "Lead": [
+          "Defines deployment, reliability and handover standards for FDE teams.",
+          "Leads the response to serious incidents across vendor and customer teams, and publishes a blameless review with follow-up actions.",
+          "Sets cost and capacity guardrails that keep deployments affordable to operate at scale."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-7"
+    },
+    {
+      "id": "D8",
+      "number": 8,
+      "kind": "core",
+      "name": "Security, Privacy, Safety and Governance",
+      "definition": "Identify risks, implement appropriate controls, respect authorization and data boundaries, secure required approvals, and escalate work beyond personal competence or authority. Apply proportionate responsible-use controls: transparency, a record of how decisions were made, and human review where a person must be able to intervene. This work starts at design, not after production: requirements are set during Domains 1 to 3, checked on every pass of the build loop, and approved before go-live.",
+      "note": "What an FDE must be able to do. Description updated in v0.5: security and privacy start at design. The number 8 is an identifier, not a step after Domain 7. Rules that apply to the use case sit in the cross-cutting Regulation, Compliance and Responsible AI domain.",
+      "indicators": {
+        "Associate": [
+          "Follows secure coding and secrets handling practice, and fixes issues found in scans or reviews.",
+          "Works only within granted access and data boundaries, and asks before crossing one.",
+          "Escalates a suspected security, privacy or safety issue the same day, through the agreed channel."
+        ],
+        "Practitioner": [
+          "Produces a risk assessment for the deployment, with proportionate controls, including threat modeling for AI-specific risks when a model or agent is used.",
+          "Prepares the evidence for the customer’s security, privacy, risk and compliance reviews, and gets the required approvals before go-live.",
+          "Implements responsible-use controls matched to the use case: transparency to affected people, a record of how decisions were made, and human review where a person must be able to intervene.",
+          "Names the work that is beyond personal competence or authority, and hands it to the right owner in writing.",
+          "New in v0.5: Gets security and privacy requirements agreed during architecture (Domain 3), and checks them on every pass of the build loop, not only before go-live."
+        ],
+        "Lead": [
+          "Defines security and governance standards for field deployments, and leads the response to serious security or safety incidents.",
+          "Works with customer security, risk and compliance leaders as a peer, and resolves disagreements about acceptable risk.",
+          "Sets responsible-use controls for high-impact use cases, and holds or stops a deployment when the controls are not in place."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-8"
+    },
+    {
+      "id": "D9",
+      "number": 9,
+      "kind": "core",
+      "name": "Embedded Collaboration, Trust and Adoption",
+      "definition": "Work alongside customer teams. Adapt communication for executives, operators, and engineers. Handle disagreement and resistance, support changes to roles and workflows, build the customer’s capability, and help the solution become part of normal operations.",
+      "note": "What an FDE must be able to do. Description unchanged from v0.3. For an internal FDE, the customer is usually the department being served, and its leader is often the main stakeholder. See internal and consulting FDEs.",
+      "indicators": {
+        "Associate": [
+          "Writes clear status updates and documentation for technical peers and users.",
+          "Supports user training and collects user feedback in a form the team can act on.",
+          "Escalates concerns early through the right channel."
+        ],
+        "Practitioner": [
+          "Runs regular readouts adapted to executives, operators and engineers, and keeps the sponsor’s confidence through setbacks.",
+          "Delivers bad news early, with options and a recommendation.",
+          "Designs and runs the adoption plan, including training, champions and changes to roles, and measures usage against the plan.",
+          "Builds the customer team’s capability so that they can extend the solution, and records what they can now do on their own."
+        ],
+        "Lead": [
+          "Is relied on by customer executives as an advisor, and resolves escalations and conflicts across organizations.",
+          "Leads change across several teams or business units, including resistance to changes in roles and workflows.",
+          "Mentors other FDEs in executive communication and difficult conversations."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-9"
+    },
+    {
+      "id": "D10",
+      "number": 10,
+      "kind": "core",
+      "name": "Delivery and Commercial Judgment",
+      "definition": "Manage scope, priorities, dependencies, uncertainty, costs, and commitments. Make sound delivery trade-offs without overpromising or bypassing controls. Know when to narrow or stop, and understand the commercial model well enough to judge cost against value. Choose a team shape, a single FDE or a small pod, that covers every domain at a cost the engagement can carry.",
+      "note": "What an FDE must be able to do. Description updated in v0.5: team shape was added. The rest is the v0.3 wording.",
+      "indicators": {
+        "Associate": [
+          "Estimates own tasks, delivers them reliably, and makes blockers and slips visible early.",
+          "Keeps a written record of commitments made to the customer and their status.",
+          "Raises scope requests to the lead instead of agreeing to them alone."
+        ],
+        "Practitioner": [
+          "Owns the engagement plan, delivers a working result early, and adjusts scope to protect the agreed outcome.",
+          "Records trade-offs between scope, speed, cost and quality, and gets the sponsor’s agreement to them.",
+          "Writes entry, exit and stop criteria for the engagement, and recommends narrowing or stopping when they are met.",
+          "Explains the cost to deliver and the value delivered in terms the sponsor and the vendor’s account team both accept.",
+          "New in v0.5: Records the team shape for the engagement, a single FDE or a pod, names who owns depth in each domain, and explains the cost trade-off to the sponsor."
+        ],
+        "Lead": [
+          "Shapes which engagements are taken on, and sets qualification and stop criteria used across a portfolio.",
+          "Structures engagements around intellectual property boundaries and commercial outcomes, with the vendor’s sales and legal teams.",
+          "Stops or reshapes an engagement when cost exceeds value, and explains the decision to customer and vendor leadership."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-10"
+    },
+    {
+      "id": "D11",
+      "number": 11,
+      "kind": "core",
+      "name": "Field Learning, Product Feedback and Reuse",
+      "definition": "Convert field experience into actionable feedback, reusable assets, and improvements to future deployments while respecting confidentiality, ownership, and product boundaries.",
+      "note": "What an FDE must be able to do. Description unchanged from v0.3.",
+      "indicators": {
+        "Associate": [
+          "Logs product issues and feature gaps with steps to reproduce and the customer impact.",
+          "Documents what was built so that others can find and reuse it.",
+          "Removes customer-confidential details before sharing any lesson outside the engagement."
+        ],
+        "Practitioner": [
+          "Writes product feedback with evidence, frequency and business impact that the product team can prioritize.",
+          "Turns deployment work into reusable assets (templates, components, runbooks) with clear ownership and permission to reuse.",
+          "Runs a retrospective at the end of a deployment, and records what future deployments should do differently.",
+          "Checks intellectual property and confidentiality boundaries with the right owner before reusing customer-derived work."
+        ],
+        "Lead": [
+          "Turns repeated field lessons into product, playbook or roadmap changes that the vendor adopts.",
+          "Runs a feedback loop between FDEs and product teams, and tracks which feedback was acted on.",
+          "Sets the rules for what may and may not be reused across customers."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-11"
+    }
+  ],
+  "cross_cutting_domains": [
+    {
+      "id": "RC",
+      "number": null,
+      "kind": "cross_cutting",
+      "name": "Regulation, Compliance and Responsible AI",
+      "definition": "Identify the laws, sector rules and internal policies that apply to a use case from the start, and keep checking them as it changes. Apply responsible AI principles: fairness, transparency, accountability, privacy and inclusion. Tell the people affected when AI is used. Get use-case sign-off from the accountable owners, such as legal, marketing and portfolio owners, before build and again before go-live. Recognize when the solution itself can help the customer meet an obligation, and bring in legal or compliance experts when a question is beyond personal competence.",
+      "note": "What an FDE must be able to do. New in v0.5. This is not legal advice, and FDEs are not expected to act as lawyers.",
+      "checkpoints": [
+        "After discovery (with Domain 1). Name the laws, sector rules and internal policies that apply, and whether AI use must be disclosed. Include them in the go, reshape or stop recommendation.",
+        "During value definition (with Domain 2). Put compliance cost and constraints into the value case. In a regulated enterprise they can change whether a use case is worth doing. Note when the solution could itself help meet an obligation.",
+        "After design, before build (with Domains 3 and 8). Confirm that the design meets the rules that apply and the security and governance requirements, before development starts.",
+        "Before go-live (with Domains 6, 7 and 8). Get written use-case sign-off from the accountable owners, and put disclosure to affected people in place.",
+        "In operation (with Domains 7 and 11). Check again when a rule changes, or when the use case grows beyond what was approved, for example new product types or new groups of users."
+      ],
+      "indicators": {
+        "Associate": [
+          "Records which rules and policies the team was told apply, and asks before using data or AI in a new way.",
+          "Labels AI-generated output where people could mistake it for a human decision or a verified fact.",
+          "Raises a possible compliance issue the same day, through the agreed channel."
+        ],
+        "Practitioner": [
+          "Produces a map of the rules and policies that apply to the use case after discovery, confirmed by the customer’s compliance owner.",
+          "Runs the checkpoint after design and before build, and records the result.",
+          "Gets written use-case sign-off from the accountable owners before go-live, and puts AI-use disclosure in place.",
+          "Applies responsible AI principles in proportion to the impact, and records how fairness, transparency, accountability, privacy and inclusion were handled."
+        ],
+        "Lead": [
+          "Sets use-case governance for a portfolio: who signs off, when, and with what evidence.",
+          "Works with customer legal, risk and compliance leaders as a peer, and stops or reshapes a use case that cannot meet its obligations.",
+          "Turns repeated compliance findings into checklists and patterns that other FDEs reuse."
+        ]
+      },
+      "html_anchor": "https://www.fdecouncil.com/framework/#domain-rc"
+    }
+  ]
+}

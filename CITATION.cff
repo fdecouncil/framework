@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+title: "FDE Council Professional Capability Framework"
+message: "If you use this framework, please cite it using these metadata. Prefer the concept DOI, which always points to the latest version."
+type: dataset
+authors:
+  - name: "FDE Council"
+    website: "https://www.fdecouncil.com"
+    email: "nsurani@fdecouncil.com"
+  - family-names: Surani
+    given-names: Noor
+    email: "nsurani@fdecouncil.com"
+    affiliation: "FDE Council"
+version: "0.5.1"
+doi: "10.5281/zenodo.24611721"
+date-released: "2026-12-01"
+url: "https://www.fdecouncil.com/framework/"
+repository-code: "https://github.com/fdecouncil/framework"
+license: CC-BY-4.0
+keywords:
+  - Forward Deployed Engineering
+  - FDE
+  - competency framework
+  - professional standards
+  - mortgage
+  - fintech
+  - AI governance
+abstract: >-
+  The FDE Council Professional Capability Framework is an open, vendor-neutral
+  public draft that describes competencies for Forward Deployed Engineering
+  across 11 core domains and one cross-cutting domain, Regulation, Compliance
+  and Responsible AI. This draft is not a certification standard and has not
+  been validated by a job task analysis.
+preferred-citation:
+  type: generic
+  title: "FDE Council Professional Capability Framework (Version 0.5, public draft)"
+  authors:
+    - name: "FDE Council"
+  year: 2026
+  month: 11
+  version: "0.5"
+  publisher: Zenodo
+  doi: "10.5281/zenodo.24611721"
+  url: "https://doi.org/10.5281/zenodo.24611721"

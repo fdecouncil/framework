@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Official framework comment form
+    url: https://www.fdecouncil.com/framework/comment/
+    about: Primary channel for comments on draft v0.5. The comment window closes on Friday, 19 December 2026. Official comments are not anonymous to reviewers.
+  - name: Standards process
+    url: https://www.fdecouncil.com/governance/
+    about: How the framework is versioned, how comments are reviewed, and the path to version 1.0.
+  - name: Report a site or data security issue
+    url: mailto:nsurani@fdecouncil.com
+    about: Email the editor privately. Do not open a public issue for security reports. See SECURITY.md.

@@ -1,0 +1,117 @@
+name: Framework comment
+description: Secondary channel for comments on FDE Framework draft v0.5. Prefer the official form linked below.
+title: "[Comment]: "
+labels:
+  - framework-comment
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The **primary** channel for official comments is the [framework comment form](https://www.fdecouncil.com/framework/comment/).
+
+        The comment window for draft v0.5 closes on Friday, 19 December 2026. After that date, official comments should wait for the next draft's form.
+
+        GitHub issues are a **secondary**, public channel and are tied to your GitHub account. They do not offer the form's quote-permission options, and they are not anonymous.
+
+        Please do not share confidential customer information. Do not use this form to report a security issue; email nsurani@fdecouncil.com as described in SECURITY.md.
+
+        This draft is not a certification standard.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Part of the framework
+      description: Choose the domain, layer, level, published change, or other part you are commenting on.
+      options:
+        - "Domain 1: Discovery and Problem Framing"
+        - "Domain 2: Workflow Design and Value Definition"
+        - "Domain 3: Solution Architecture and Enterprise Integration"
+        - "Domain 4: Data Foundations and Engineering"
+        - "Domain 5: Software Engineering and Rapid Experimentation"
+        - "Domain 6: Verification, Evaluation and Outcome Measurement"
+        - "Domain 7: Production Deployment, Reliability and Operations"
+        - "Domain 8: Security, Privacy, Safety and Governance"
+        - "Domain 9: Embedded Collaboration, Trust and Adoption"
+        - "Domain 10: Delivery and Commercial Judgment"
+        - "Domain 11: Field Learning, Product Feedback and Reuse"
+        - "Cross-cutting domain: Regulation, Compliance and Responsible AI"
+        - "Enablement and handoff layer"
+        - "Levels in general (Associate, Practitioner, Lead)"
+        - "Level: Associate"
+        - "Level: Practitioner"
+        - "Level: Lead"
+        - "Change 1: Regulation, compliance and responsible AI"
+        - "Change 2: Security and privacy before production"
+        - "Change 3: An iterate loop across Domains 3 to 7"
+        - "Change 4: Rapid prototype in value definition"
+        - "Change 5: Training and handoff layer"
+        - "Change 6: Internal FDEs, not only consultants"
+        - "Change 7: Domains are not a sequence"
+        - "Change 8: Token and AI cost budgeting"
+        - "Change 9: Evaluating alternative options"
+        - "Change 10: Team shape: one FDE or a pod"
+        - "Another part (name it in the comment text)"
+        - "General comment on the draft"
+    validations:
+      required: true
+  - type: dropdown
+    id: stance
+    attributes:
+      label: Your position
+      options:
+        - Support
+        - Oppose
+        - Suggest rewording
+        - Question
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: Specific text or indicator
+      description: Quote or name the exact text, domain, or indicator if you can, so reviewers can find it.
+      placeholder: Paste or name the published wording you are commenting on.
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed wording
+      description: Optional. Suggest replacement wording if you have it.
+    validations:
+      required: false
+  - type: textarea
+    id: rationale
+    attributes:
+      label: Rationale
+      description: Optional. Say what is missing, wrong, or unclear, and why the change would help.
+    validations:
+      required: false
+  - type: dropdown
+    id: context
+    attributes:
+      label: How you work as an FDE
+      options:
+        - In-house FDE (internal to the organization I deploy for)
+        - Consultant or vendor FDE (deploying for customers)
+        - Both
+        - I lead or hire FDEs
+        - Not an FDE
+        - Prefer not to say
+    validations:
+      required: false
+  - type: input
+    id: industry
+    attributes:
+      label: Industry
+      description: Optional. For example mortgage, fintech, or another sector.
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I understand this issue is public, and I have not included confidential customer information.
+          required: true
+        - label: I have read the contributing guide and I know the official comment form is the primary channel.
+          required: true
